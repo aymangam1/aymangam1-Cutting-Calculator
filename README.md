@@ -40,3 +40,7 @@ A Flutter app that optimizes 1D cutting plans for bars/profiles (e.g. aluminum, 
 ## License
 
 This project is available for personal and educational use.
+
+## Link
+
+https://drive.google.com/file/d/1rQMCTg4Oy6ZLD1zCwc4qJFzEZUm_89b5/view?usp=drive_link
